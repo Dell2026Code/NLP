@@ -1,0 +1,169 @@
+/* ===================== 基础 ===================== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  background: #f0f4f8;
+  color: #333;
+}
+
+/* ===================== 顶部导航 ===================== */
+.navbar {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: #fff;
+  padding: 22px 40px;
+  text-align: center;
+}
+.navbar h1 { font-size: 24px; letter-spacing: 1px; }
+.subtitle { opacity: 0.85; font-size: 13px; margin-top: 6px; }
+
+.container { max-width: 1100px; margin: 20px auto; padding: 0 16px; }
+
+/* ===================== 卡片 ===================== */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.card h2 { font-size: 17px; margin-bottom: 12px; color: #1e3a8a; }
+
+/* ===================== 输入区 ===================== */
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: vertical;
+  font-family: inherit;
+}
+textarea:focus { outline: none; border-color: #3b82f6; }
+
+.controls { display: flex; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+select, button {
+  padding: 9px 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  font-family: inherit;
+}
+button {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover { background: #2563eb; }
+button:disabled { background: #9ca3af; cursor: wait; }
+
+/* ===================== 情感结果 ===================== */
+.sentiment-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+.sentiment-box .emoji { font-size: 32px; }
+.sentiment-box .label { font-size: 22px; font-weight: 700; }
+.sentiment-box .detail { color: #555; font-size: 13px; }
+.sentiment-positive { background: #dcfce7; border-left: 5px solid #16a34a; }
+.sentiment-negative { background: #fee2e2; border-left: 5px solid #dc2626; }
+.sentiment-neutral  { background: #f3f4f6; border-left: 5px solid #9ca3af; }
+.sentiment-error    { background: #fff7ed; border-left: 5px solid #f59e0b; }
+
+/* ===================== 实体高亮 ===================== */
+.entity-original {
+  padding: 12px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 2;
+  margin-bottom: 14px;
+  word-break: break-all;
+}
+.ent {
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin: 0 1px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.ent-PER { background: #dbeafe; color: #1d4ed8; }   /* 人名-蓝 */
+.ent-LOC { background: #dcfce7; color: #15803d; }   /* 地名-绿 */
+.ent-ORG { background: #ede9fe; color: #6d28d9; }   /* 机构-紫 */
+.ent-PRO { background: #ffedd5; color: #c2410c; }   /* 产品-橙 */
+.ent-TIM { background: #e5e7eb; color: #4b5563; }   /* 时间-灰 */
+
+/* ===================== 实体表格 ===================== */
+.entity-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.entity-table th, .entity-table td {
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  text-align: left;
+}
+.entity-table th { background: #f1f5f9; color: #1e3a8a; }
+.entity-table tr:hover td { background: #f8fafc; }
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  color: #fff;
+}
+.tag-PER { background: #3b82f6; }
+.tag-LOC { background: #16a34a; }
+.tag-ORG { background: #8b5cf6; }
+.tag-PRO { background: #f97316; }
+.tag-TIM { background: #6b7280; }
+
+/* ===================== 图表 ===================== */
+.figure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+.figure-grid img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+.figure-item { text-align: center; }
+.figure-item .cap { font-size: 13px; color: #6b7280; margin-top: 6px; }
+
+/* ===================== 模型对比表 ===================== */
+.sub-head { font-size: 15px; color: #1e3a8a; margin: 14px 0 8px; }
+.compare-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.compare-wrap th, .compare-wrap td {
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  text-align: center;
+}
+.compare-wrap th { background: #f1f5f9; color: #1e3a8a; }
+.compare-wrap tr:hover td { background: #f8fafc; }
+.best { color: #16a34a; font-weight: 700; }
+
+.hint { color: #9ca3af; font-size: 13px; }
+.loading { color: #6b7280; font-size: 14px; padding: 8px 0; }
+
+/* ===================== 页脚 ===================== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;
+  font-size: 12px;
+}
