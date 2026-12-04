@@ -322,5 +322,3 @@ streamlit run app.py
 对应结果 JSON 尚未生成。生成后重跑 `python -m src.evaluate` 即会自动纳入。
 
 ---
-
-完整实验报告、答辩 PPT 与上传说明见课程提交目录中的 `实验报告.md`、`答辩PPT.pptx`、`说明文档.md`。
